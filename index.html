@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ████████████████████████████████████████████
+     ★★★ 書き換えてください：タブに表示されるタイトル ★★★
+     ████████████████████████████████████████████ -->
+<title>b1.envのサイト</title>
+<!-- ████████████████████████████████████████████
+     ★★★ ここまで ★★★
+     ████████████████████████████████████████████ -->
+
+<style>
+  /* ============================================
+     デザイン設定（色を変えたい時だけここを触ります）
+     文章の書き換えには関係ありません
+     ============================================ */
+  :root {
+    --bg: #121212;        /* 背景色 */
+    --text: #ececec;      /* メインの文字色 */
+    --muted: #a3a3a3;     /* 補助の文字色（明るいグレー） */
+    --line: #2a2a2a;      /* 区切り線・枠線 */
+    --accent: #ffffff;    /* ホバー時の強調色 */
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", Meiryo, system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.9;
+    letter-spacing: 0.03em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 18vh 24px 12vh;
+  }
+
+  section { margin-bottom: 96px; }
+
+  /* サイトタイトル（名前） */
+  h1 {
+    font-size: clamp(2.2rem, 8vw, 3.6rem);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: 0.02em;
+    margin-bottom: 20px;
+  }
+
+  .tagline {
+    color: var(--muted);
+    font-size: 1rem;
+  }
+
+  h2 {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--muted);
+    padding-bottom: 14px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .about p { max-width: 34em; }
+  .about p + p { margin-top: 1.2em; }
+
+  /* 活動・趣味リスト */
+  .list { list-style: none; }
+  .list li {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .list li:first-child { padding-top: 0; }
+  .list li:last-child { border-bottom: none; }
+  .list strong {
+    display: block;
+    font-weight: 500;
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+  }
+  .list span {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  /* リンクボタン */
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .links a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.95rem;
+    padding: 11px 22px;
+    border: 1px solid #3a3a3a;
+    border-radius: 999px;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+  }
+  .links a:hover,
+  .links a:focus-visible {
+    background: var(--accent);
+    color: var(--bg);
+    border-color: var(--accent);
+    outline: none;
+  }
+
+  footer {
+    color: #6b6b6b;
+    font-size: 0.8rem;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+  }
+
+  @media (max-width: 480px) {
+    .wrap { padding-top: 12vh; }
+    section { margin-bottom: 72px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .links a { transition: none; }
+  }
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+  <!-- 1. サイトタイトル／名前 -->
+  <header>
+    <!-- ████████████████████████████████████████████
+         ★★★ 書き換えてください：あなたの名前（サイトタイトル） ★★★
+         ████████████████████████████████████████████ -->
+    <h1>b1.envのサイト</h1>
+    <!-- ████████████████████████████████████████████
+         ★★★ ここまで ★★★
+         ████████████████████████████████████████████ -->
+
+    <!-- ████████████████████████████████████████████
+         ★★★ 書き換えてください：ひとこと（肩書きなど。不要なら行ごと削除OK） ★★★
+         ████████████████████████████████████████████ -->
+    <p class="tagline">特に意味はない</p>
+    <!-- ████████████████████████████████████████████
+         ★★★ ここまで ★★★
+         ████████████████████████████████████████████ -->
+  </header>
+
+  <main style="margin-top: 96px;">
+
+    <!-- 2. 自己紹介 -->
+    <section class="about">
+      <h2>About</h2>
+      <!-- ████████████████████████████████████████████
+           ★★★ 書き換えてください：自己紹介文 ★★★
+           段落を増やしたい時は <p>〜</p> の行をコピーして追加します
+           ████████████████████████████████████████████ -->
+      <p>b1envです。2010年生まれです。</p>
+      <p>誕生日とか住んでる地域は秘密です。</p>
+      <!-- ████████████████████████████████████████████
+           ★★★ ここまで ★★★
+           ████████████████████████████████████████████ -->
+    </section>
+
+    <!-- 3. 活動内容・趣味 -->
+    <section>
+      <h2>Activities</h2>
+      <ul class="list">
+
+        <!-- ████████████████████████████████████████████
+             ★★★ 書き換えてください：活動・趣味リスト ★★★
+             項目を増やしたい時は <li>〜</li> をまるごとコピーして追加します
+             ████████████████████████████████████████████ -->
+        <li>
+          <strong>SNS</strong>
+          <span>※blueskyしかやってません</span>
+        </li>
+        <li>
+          <strong>そのほかの活動</strong>
+          <span>※bluesky以外やってません</span>
+        </li>
+        <li>
+          <strong>好きなもの・趣味</strong>
+          <span>音楽鑑賞。邦楽洋楽なら大体聴きます。HIPHOPとかKPOPもちょっとだけなら知ってます。</span>
+        </li>
+        <!-- ████████████████████████████████████████████
+             ★★★ ここまで ★★★
+             ████████████████████████████████████████████ -->
+
+      </ul>
+    </section>
+
+    <!-- 4. SNS・連絡先リンク -->
+    <section>
+      <h2>Links</h2>
+      <div class="links">
+
+        <!-- ████████████████████████████████████████████
+             ★★★ 書き換えてください：SNS・連絡先リンク ★★★
+             href="" の中にURLを、> < の間にボタンの表示名を書きます
+             使わないものは <a>〜</a> の1行ごと削除してください
+             ████████████████████████████████████████████ -->
+        <a href="https://bsky.app/profile/b1env.bsky.social" target="_blank" rel="noopener">bluesky</a>
+        <!-- ████████████████████████████████████████████
+             ★★★ ここまで ★★★
+             ████████████████████████████████████████████ -->
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <!-- ████████████████████████████████████████████
+         ★★★ 書き換えてください：フッターの著作権表記 ★★★
+         ████████████████████████████████████████████ -->
+    © 【2026 b1.env】
+    <!-- ████████████████████████████████████████████
+         ★★★ ここまで ★★★
+         ████████████████████████████████████████████ -->
+  </footer>
+
+</div>
+</body>
+</html>
